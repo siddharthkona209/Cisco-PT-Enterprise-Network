@@ -24,7 +24,7 @@ The finished network consisted of:
 
 ### VLAN
 <p align="center">
-  <img src="Screenshots/Final%20Subinterface%20List.png" width="85%" alt="Final Router Subinterface List">
+  <img src="Screenshots/Final%20Subinterface%20List.png" width="95%" alt="Final Router Subinterface List">
 </p>
 
 Created six VLANs to represent separate departments and tools  
